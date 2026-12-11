@@ -33,6 +33,10 @@ uv run --locked pytest
 
 SQLite 数据默认存放在 `data/caseflow.sqlite3`。可用 `CASEFLOW_DB_PATH` 指定其他路径。当前服务用于本地开发，接入 PostgreSQL、鉴权和模型的进度见路线图。
 
+## 面试图解手册
+
+[AI Agent 面试图解手册](docs/ai-agent-interview-handbook.html)收录 72 道详细解答和 12 张流程图，覆盖编排、Harness、工具调用、MCP、RAG 和评测。下载 HTML 后用浏览器打开，可离线搜索题目和筛选优先题。
+
 ## 贡献
 
 欢迎提交 Issue 或 PR。说明要解决的业务问题、复现步骤和验证方式，使用公开或合成的演示数据。
