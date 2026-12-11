@@ -2,7 +2,9 @@
 
 An open-source learning project for a document-grounded support agent. The goal is a service that answers questions with citations, looks up support tickets, and asks for confirmation before creating one.
 
-Caseflow Agent 是一个企业知识库与工单助手的开源学习项目。当前版本提供可独立运行的工单 API，作为下一阶段 Agent 的工具后端。[16 周路线图](ROADMAP.md)
+Caseflow Agent 是一个企业知识库与工单助手的开源学习项目。当前版本提供可独立运行的工单 API，作为 Agent 的工具后端。
+
+后续会先用 Python 写一个最小 Agent 循环，再用 LangGraph 编排知识问答、工单查询和确认后创建。Agent Harness 负责上下文、工具权限、资源预算、中断恢复和执行追踪。评测程序会复用这些接口，验证每条路径的最终状态。[16 周路线图](ROADMAP.md) · [Agent 编排与 Harness 设计](docs/agent-orchestration-and-harness.md)
 
 ## 本地启动
 
