@@ -35,7 +35,7 @@ SQLite 数据默认存放在 `data/caseflow.sqlite3`。可用 `CASEFLOW_DB_PATH`
 
 ## 面试图解手册
 
-[AI Agent 面试图解手册](docs/ai-agent-interview-handbook.html)收录 72 道详细解答和 12 张流程图，覆盖编排、Harness、工具调用、MCP、RAG 和评测。下载 HTML 后用浏览器打开，可离线搜索题目和筛选优先题。
+AI Agent 面试图解手册收录 72 道详细解答和 12 张流程图，覆盖编排、Harness、工具调用、MCP、RAG 和评测。阅读或打印可用 [PDF 版](docs/ai-agent-interview-handbook.pdf)，离线搜索和筛选可用 [HTML 版](docs/ai-agent-interview-handbook.html)。
 
 ## 贡献
 
